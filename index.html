@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Habit Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Habit Tracker</h1>
+
+    <!-- Habit Dropdown -->
+    <select id="habitInput">
+        <option value="">-- Select Habit --</option>
+        <option value="Wake up early">Wake up early</option>
+        <option value="Exercise">Exercise</option>
+        <option value="Read a book">Read a book</option>
+        <option value="Meditation">Meditation</option>
+        <option value="Drink Water">Drink Water</option>
+        <option value="Practice Coding">Practice Coding</option>
+    </select>
+
+    <!-- Day Dropdown -->
+    <select id="goalType">
+        <option value="">-- Select Day --</option>
+        <option value="Monday">Monday</option>
+        <option value="Tuesday">Tuesday</option>
+        <option value="Wednesday">Wednesday</option>
+        <option value="Thursday">Thursday</option>
+        <option value="Friday">Friday</option>
+        <option value="Saturday">Saturday</option>
+        <option value="Sunday">Sunday</option>
+    </select>
+
+    <!-- Time Picker -->
+    <input type="time" id="habitTime">
+
+    <button onclick="addHabit()">Add Habit</button>
+
+    <ul id="habitList"></ul>
+
+    <div class="progress-box">
+        <div id="progressBar"></div>
+    </div>
+
+    <p id="progressText">Progress: 0%</p>
+    <button id="clearProgressBtn" onclick="resetProgress()">Clear Progress</button>
+
+    <p class="hint">
+        Click habit to mark complete | Double-click to delete | Click "Clear Progress" to reset percentage
+    </p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
